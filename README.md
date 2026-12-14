@@ -1,5 +1,7 @@
 <a id="english"></a>
 
+https://github.com/Nguyen-Thoai/esp32-s3-youtube-player/
+
 # ESP32-S3 1.9" Parallel 8-Bit — Nguyen Thoai
 
 🌐 **English** · [Tiếng Việt](#vietnamese)
